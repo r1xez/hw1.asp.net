@@ -1,0 +1,16 @@
+﻿@page
+@model hw1.asp.net.Pages.Task4Model
+@{
+}
+
+<h1>Ресторани міста Вінниця</h1>
+
+<ul class="restaurant-list">
+    @foreach (var restaurant in Model.Restaurants)
+    {
+        <li>
+            <h3>@restaurant.Name</h3>
+            <p><strong>Опис:</strong> @restaurant.Description</p>
+        </li>
+    }
+</ul>

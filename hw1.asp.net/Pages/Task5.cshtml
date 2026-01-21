@@ -1,0 +1,16 @@
+﻿@page
+@model hw1.asp.net.Pages.Task5Model
+@{
+}
+<div>
+    <h2>Task 5</h2>
+    <p>Список країн:</p>
+    <ul class="country-list">
+        @foreach (var country in Model.CountriesList)
+        {
+            <li>
+                <strong>@country.Name</strong>: @country.Description
+            </li>
+        }
+    </ul>
+</div>
